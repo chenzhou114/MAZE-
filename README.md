@@ -1,15 +1,32 @@
-# MAZE
+# 迷宫闯关对战系统 · 成员 D 阶段成果
 
-四人协作项目仓库。
+C++17 + Qt 6 Widgets，数据结构课程设计，四人分组协作。
 
-## 分支约定
+## 阶段进度
 
-- `main`：汇总版本，受保护，不直接推送
-- 每人一条自己的分支，改完发 Pull Request 合并进 main
+| 阶段 | 内容 | 状态 |
+|---|---|---|
+| 一 | 需求分析与接口设计 | 已完成 |
+| 二 | 核心实现 | 待开始 |
+| 三 | 集成交付 | 待开始 |
 
-## 基本流程
+## 本阶段交付
 
-1. `git clone https://github.com/chenzhou114/MAZE-.git`
-2. `git checkout 自己的分支`
-3. 改代码 → `git add .` → `git commit -m "说明"` → `git push`
-4. 网页上发 Pull Request，等合并
+- `课程设计详细解析.md`：全局架构、分层结构、各组文件分工，以及 D 组三个模块的设计说明
+- `persistence/Paths.h`、`MapIO.h`、`Records.h`：三个模块接口定义
+- `docs/开发进度.md`：分阶段记录
+
+## 下一步
+
+实现 `Paths.cpp`、`MapIO.cpp`、`Records.cpp`，随后集成可运行交付包。
+
+## 分组与分支
+
+| 分支 | 成员 | 模块 |
+|---|---|---|
+| dev1 | 成员 A | core：数据结构与算法 |
+| dev2 | 成员 B | client：Qt 界面 |
+| dev3 | 成员 C | net：局域网 P2P |
+| dev4 | 成员 D（本分支） | persistence：文件读写 / 存档 / 历史记录 |
+
+`main` 为汇总版本，各分支改完发 Pull Request 合并。
