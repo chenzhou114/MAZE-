@@ -7,18 +7,20 @@ C++17 + Qt 6 Widgets，数据结构课程设计，四人分组协作。
 | 阶段 | 内容 | 状态 |
 |---|---|---|
 | 一 | 需求分析与接口设计 | 已完成 |
-| 二 | 核心实现 | 待开始 |
+| 二 | 核心实现 | 已完成 |
 | 三 | 集成交付 | 待开始 |
 
 ## 本阶段交付
 
-- `课程设计详细解析.md`：全局架构、分层结构、各组文件分工，以及 D 组三个模块的设计说明
-- `persistence/Paths.h`、`MapIO.h`、`Records.h`：三个模块接口定义
-- `docs/开发进度.md`：分阶段记录
+- `persistence/Paths.cpp`：资源相对路径解析
+- `persistence/MapIO.cpp`：`.maze` 关卡文件读写（兼容 MAZE 1 / MAZE 2）
+- `persistence/Records.cpp`：关卡树、`progress.txt`、`records.csv` 读写，写记录带重试
 
-## 下一步
+接口与实现已齐，D 组模块完成，下一步做集成与可执行交付。
 
-实现 `Paths.cpp`、`MapIO.cpp`、`Records.cpp`，随后集成可运行交付包。
+## 附：完整项目说明
+
+见 `课程设计详细解析.md`；运行方式与交付物清单将在阶段三补齐。
 
 ## 分组与分支
 
