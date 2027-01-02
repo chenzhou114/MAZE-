@@ -8,9 +8,15 @@
 namespace persist {
 
 bool parseLevelText(const std::string& text, core::GameLevel& out, std::string& err) {
+    // 去掉记事本保存的 UTF-8 BOM，避免第一行（文件头/首行网格）识别失败
+    size_t start = 0;
+    if (text.size() >= 3 && static_cast<unsigned char>(text[0]) == 0xEF &&
+        static_cast<unsigned char>(text[1]) == 0xBB && static_cast<unsigned char>(text[2]) == 0xBF) {
+        start = 3;
+    }
     std::vector<std::string> lines;
     std::string cur;
-    std::istringstream in(text);
+    std::istringstream in(text.substr(start));
     while (std::getline(in, cur)) lines.push_back(cur);
     if (!core::GameLevel::fromLines(lines, out, err)) return false;
     return true;
